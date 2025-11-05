@@ -260,7 +260,6 @@ class Car implements Runnable {
                     }
                 }
             });
-            // ---------------------------
 
             mutex.V();
             full.V();
